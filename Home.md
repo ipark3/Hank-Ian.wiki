@@ -16,10 +16,11 @@ We will first collect data from related fields such as Education levels, Funding
 ### References:
 **World Bank Open Data:** https://data.worldbank.org <br><br>
 
-**School enrollment primary:** https://data.worldbank.org/topic/education?end=2022&locations=US&start=1971 <br><br>
+**School enrollment primary:** <br> 
+https://data.worldbank.org/topic/education?end=2022&locations=US&start=1971 <br><br>
 
-**Government expenditure on education, total(% of GDP) - United States:** https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=US <br><br>
+**Government expenditure on education, total(% of GDP) - United States:** <br> https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=US <br><br>
 
-**Poverty headcount ratio at $2.15 a day (2017 PPP)(% of population) - United States: ** <br>
+**Poverty headcount ratio at .15 a day (2017 PPP)(% of population) - United States:** <br>
 https://data.worldbank.org/indicator/SI.POV.DDAY?locations=US <br><br>
 
