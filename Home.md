@@ -7,7 +7,8 @@ Ian Park - ipark3@angelo.edu
 ### Project Description: 
 Our poject aims to show the relationship of education levels and economic devolopement. This can be shown by showing how government funding towards education and education levels relate to the level of poverty.
 
-### Dataset: World Bank Open Data which is a global datasets on subjects such as health, education, agriculture, and economics.
+### Dataset: 
+World Bank Open Data which is a global datasets on subjects such as health, education, agriculture, and economics.
 
 ### Project details:
 We will first collect data from related fields such as Education levels, Funding, and Economic levels for countries. We will then track how the level of education, funding affect the economic level for the country.
