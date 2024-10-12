@@ -14,6 +14,6 @@ World Bank Open Data which is a global datasets on subjects such as health, educ
 We will first collect data from related fields such as Education levels, Funding, and Economic levels for countries. We will then track how the level of education, funding affect the economic level for the country.
 
 ### References:
-World Bank Open Data: data.worldbank.org <br><br>
-School enrollment primary: https://data.worldbank.org/topic/education?end=2022&locations=US&start=1971 <br><br>
-Government expenditure on education, total(% of GDP) - United States: https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=US <br><br>
+**World Bank Open Data:** data.worldbank.org <br><br>
+**School enrollment primary:** https://data.worldbank.org/topic/education?end=2022&locations=US&start=1971 <br><br>
+**Government expenditure on education, total(% of GDP) - United States: **https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=US <br><br>
