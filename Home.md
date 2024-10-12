@@ -1,7 +1,7 @@
 # Welcome to the Hank-I wiki!
 
 ### Team Info:
-Hank Koch - hkoch1@angelo.edu
+Hank Koch - hkoch1@angelo.edu <br> 
 Ian Park - ipark3@angelo.edu
 
 ### Project Description: 
