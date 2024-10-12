@@ -16,4 +16,4 @@ We will first collect data from related fields such as Education levels, Funding
 ### References:
 **World Bank Open Data:** data.worldbank.org <br><br>
 **School enrollment primary:** https://data.worldbank.org/topic/education?end=2022&locations=US&start=1971 <br><br>
-**Government expenditure on education, total(% of GDP) - United States: **https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=US <br><br>
+**Government expenditure on education, total(% of GDP) - United States:** https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=US <br><br>
