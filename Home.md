@@ -5,7 +5,7 @@ Hank Koch - hkoch1@angelo.edu <br>
 Ian Park - ipark3@angelo.edu
 
 ### Project Description: 
-Our poject aims to show the relationship of education levels and economic devolopement. This can be shown by showing how government funding towards education and education levels relate to the level of poverty.
+Our project aims to show the relationship of education levels and economic development. This can be shown by showing how government funding towards education and education levels relate to the level of poverty.
 
 ### Dataset: 
 World Bank Open Data which is a global datasets on subjects such as health, education, agriculture, and economics.
