@@ -1,4 +1,4 @@
-# Welcome to the Hank-I wiki!
+# Welcome to the Hank-Ian wiki!
 
 ### Team Info:
 Hank Koch - hkoch1@angelo.edu <br> 
