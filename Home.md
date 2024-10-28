@@ -8,6 +8,7 @@ Ian Park - ipark3@angelo.edu
 Our project aims to show the relationship of air quality and how it can cause respirtory issues. This Dataset intense to show how the popllutants we release can lead to increased cardiovascular disease. We want the readers to understand of the dangers that are increasing in our ever growing world.
 
 ### Dataset: 
+Our first dataset is Air Quality which shows the air quaility for New York and has a list of respiratory illness related to the quality. Our second dataset is one that shows micrograms per cubic meter for the world. It will help us to compare the higher countries to the lower. Lastly the last database shows us the causes of death for each state including respiratory that we could use to show that larger states have increase deaths due to more polution.
 
 
 ### Project details:
@@ -23,4 +24,6 @@ https://catalog.data.gov/dataset/air-quality <br><br>
 **PM2.5 air pollution, mean annual exposure:** <br>
 https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?end=2020&start=1990&view=chart <br><br>
 
+**NCHS - Leading Causes of Death: United States:** <br>
+https://catalog.data.gov/dataset/nchs-leading-causes-of-death-united-states <br><br>
 
