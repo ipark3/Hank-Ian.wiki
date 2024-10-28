@@ -11,13 +11,13 @@ Our project aims to show the relationship of air quality and how it can cause re
 
 
 ### Project details:
-We will first collect data from related fields such as Education levels, Funding, and Economic levels for countries. We will then track how the level of education, funding affect the economic level for the country.
+We paln to use our Dataset to show how in larger cities that have increased air pollution also have an increase of respiratory diseases. We will then compare the data to smaller cities where air pollution is less to see if there is a decrease in respiratory illness. We will use three datasets to help support the hypothesis.
 
 ### References:
 **World Bank Open Data:** https://data.worldbank.org <br><br>
 
-**School enrollment primary:** <br> 
-https://data.worldbank.org/topic/education?end=2022&locations=US&start=1971 <br><br>
+**Air Quality:** <br> 
+https://catalog.data.gov/dataset/air-quality <br><br>
 
 **Government expenditure on education, total(% of GDP) - United States:** <br> https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=US <br><br>
 
