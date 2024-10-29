@@ -16,12 +16,12 @@ We paln to use our Dataset to show how countries that have increased air polluti
 
 ### References:
 **World Bank Open Data:** <br>
-https://data.worldbank.org <br><br>
+https://data.worldbank.org <br>
 **DATA.GOV:** <br>
-https://data.gov/ <br><br>
+https://data.gov/ <br>
 
 **Air Quality:** <br> 
-https://catalog.data.gov/dataset/air-quality <br><br>
+https://catalog.data.gov/dataset/air-quality <br>
 
 **PM2.5 air pollution, mean annual exposure:** <br>
 https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?end=2020&start=1990&view=chart <br><br>
