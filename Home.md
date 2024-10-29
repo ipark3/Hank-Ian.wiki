@@ -5,14 +5,14 @@ Hank Koch - hkoch1@angelo.edu <br>
 Ian Park - ipark3@angelo.edu
 
 ### Project Description: 
-Our project aims to show the relationship of air quality and how it can cause respirtory issues. This Dataset intense to show how the popllutants we release can lead to increased cardiovascular disease. We want the readers to understand of the dangers that are increasing in our ever growing world.
+Our project aims to show the relationship of air quality and how it can cause respiratory issues. This Dataset intends to show how the pollutants we release can lead to increased cardiovascular disease. We want the readers to understand of the dangers that are increasing in our ever growing world.
 
 ### Dataset: 
-Our first dataset is Air Quality which shows the air quaility for New York and has a list of respiratory illness related to the quality. Our second dataset is one that shows micrograms per cubic meter for the world. It will help us to compare the higher countries to the lower. Lastly the last database shows us the causes of death for each state including respiratory that we could use to show that larger states have increase deaths due to more polution.
+Our first dataset is Air Quality which shows the air quality for New York and has a list of respiratory illness related to the quality. Our second dataset is one that shows micrograms per cubic meter for the world. It will help us to compare the higher countries to the lower. Lastly the last database shows us the causes of death for each state including respiratory that we could use to show that larger states have increase deaths due to more pollution.
 
 
 ### Project details:
-We paln to use our Dataset to show how countries that have increased air pollution also have an increase of respiratory diseases. We will then compare the data to smaller cities where air pollution is less to see if there is a decrease in respiratory illness. We will use three datasets to help support the hypothesis.
+We plan to use our Dataset to show how countries that have increased air pollution also have an increase of respiratory diseases. We will then compare the data to smaller cities where air pollution is less to see if there is a decrease in respiratory illness. We will use three datasets to help support the hypothesis.
 
 ### References:
 **World Bank Open Data:** <br>
